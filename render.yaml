@@ -8,7 +8,8 @@ services:
     region: singapore
     rootDir: backend
     buildCommand: npm ci && npm run build # backend/package-lock.json is in rootDir; ci is reproducible
-    startCommand: npm start
+    # Not `npm start`: its prestart recompiles TypeScript, which runs out of memory on the free instance.
+    startCommand: node dist/src/server.js
     healthCheckPath: /api/health
     autoDeploy: true
     buildFilter:
