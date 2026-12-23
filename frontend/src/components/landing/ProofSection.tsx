@@ -7,11 +7,11 @@ const HalftoneReveal = lazy(() => import("@/components/reactbits/HalftoneReveal"
 
 const ART = "/landing/proof.png";
 const ALT =
-  "A résumé page under review. The claim “Expert in everything” is circled and struck out in red pen; the line “Judged: 14 of 14 tests” carries a green check.";
+  "A résumé page under review. The claim “Expert in everything” is circled and struck out in red pen; the line “Defended: 3 of 3 levels” carries a green check.";
 
 /**
  * A graphic that makes the argument without words: a printed halftone of a résumé that swells into full colour under
- * the cursor (or a finger). Red marks the claim that was struck out, green the result that was judged. Under reduced
+ * the cursor (or a finger). Red marks the claim that was struck out, green the claim that was defended. Under reduced
  * motion the effect is static, and if WebGL is unavailable the plain picture is shown instead.
  */
 export const ProofSection: React.FC = () => {
@@ -30,12 +30,12 @@ export const ProofSection: React.FC = () => {
             id="proof-title"
             className="serif mt-4 text-[clamp(2rem,4.2vw,3.5rem)] font-medium leading-[1.04] tracking-[-0.03em]"
           >
-            Ink is a claim. A judged result is proof.
+            Ink is a claim. A defended answer is proof.
           </h2>
           <p className="mt-5 max-w-md leading-relaxed text-ink-secondary">
             Move your cursor over the page. Under the dots is the résumé as it looks once
-            it has been checked: one line struck out in red pen, one confirmed by hidden
-            tests.
+            it has been checked: one line struck out in red pen, one defended in your own
+            answers. Code judging against hidden tests is coming soon.
           </p>
         </m.div>
         <m.div

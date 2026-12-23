@@ -43,8 +43,9 @@ const PrivacyPage: React.FC = () => (
     <LegalSection title="Why we use it">
       <p>
         To run the features you ask for: extracting and testing claims from your résumé,
-        planning your preparation, running and judging your code, and answering your
-        questions. We do not sell your data and we do not use it for advertising.
+        planning your preparation, running and judging your code (coming soon), and
+        answering your questions. We do not sell your data and we do not use it for
+        advertising.
       </p>
     </LegalSection>
 

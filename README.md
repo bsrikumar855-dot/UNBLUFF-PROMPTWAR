@@ -81,7 +81,7 @@ An **Agent Activity** log on the page shows every action and every handoff betwe
 
 **AI mentor** with persistent, learner-controlled memory.
 
-**Other modules of the platform** (they come from the original UNBLUFF base): company-wise DSA arena, coding workspace, DSA and DBMS lessons, job matching, résumé builder with ATS score, GitHub and LeetCode insights. Modules that need external services (code execution, PDF compile, GitHub OAuth) are disabled unless configured.
+**Other modules of the platform** (they come from the original UNBLUFF base): company-wise DSA arena, coding workspace (running and judging code is coming soon), DSA and DBMS lessons, job matching, résumé builder with ATS score, GitHub and LeetCode insights. Modules that need external services (code execution, PDF compile, GitHub OAuth) are disabled unless configured.
 
 ## Problem statement → feature → code → test
 

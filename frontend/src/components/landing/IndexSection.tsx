@@ -15,12 +15,12 @@ const MODULES = [
   {
     to: routes.dsa,
     name: "DSA Arena",
-    copy: "Company and topic navigation, search and filters, with a coding workspace for every judged exercise.",
+    copy: "Company and topic navigation, search and filters, with a coding workspace. Running and judging code is coming soon.",
   },
   {
     to: routes.dsaAnalytics,
     name: "Analytics and revision",
-    copy: "What your judged submissions show, and which questions to come back to, and when.",
+    copy: "Coming soon with code judging: what your submissions show, and which questions to come back to, and when.",
   },
   {
     to: routes.mentor(),

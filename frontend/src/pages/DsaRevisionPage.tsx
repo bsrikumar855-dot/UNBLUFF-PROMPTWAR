@@ -101,7 +101,7 @@ const DsaRevisionPage: React.FC = () => {
             Revision <em>queue</em>
           </>
         }
-        description="Questions to come back to, ordered by priority and due date. Solve one again with a judged submission to move it forward."
+        description="Questions to come back to, ordered by priority and due date. Solve one again with a judged submission to move it forward. Code judging is coming soon."
       />
 
       <div

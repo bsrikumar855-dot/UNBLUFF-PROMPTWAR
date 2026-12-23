@@ -4,9 +4,9 @@ import { MaskedText } from "@/components/motion/MaskedText";
 import { EASE, canObserve } from "@/components/motion/ease";
 
 const COUNTS = [
-  "A coding submission judged against the hidden tests of a first-party exercise, by an execution service the operator has verified",
   "A DBMS quiz passed, graded on the server from answers it never sent you",
   "Interview answers graded during an audit session",
+  "Coming soon: a coding submission judged against the hidden tests of a first-party exercise, by an execution service the operator has verified",
 ];
 const NEVER = [
   "Sample runs and anything you only ran, never submitted",
@@ -75,7 +75,7 @@ export const CountsSection: React.FC = () => (
         id="counts-title"
         className="serif mt-4 max-w-4xl text-display font-medium leading-[1.02]"
       >
-        <MaskedText text="Practice counts only when it is judged" inView />
+        <MaskedText text="Practice counts only when it is graded" inView />
       </h2>
       <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink-secondary">
         Your plan, analytics and revision queue are built from records the system can

@@ -150,7 +150,7 @@ const LearnPatternPage: React.FC = () => {
                 id="practice"
                 icon={ListChecks}
                 title="Practice"
-                sub="Open a public problem in a new tab, or solve one of UNBLUFF's own and have it judged."
+                sub="Open a public problem in a new tab, or open one of UNBLUFF's own. Code judging is coming soon."
               >
                 <ul className="grid gap-3">
                   {pattern.problems.map((pr) => {
@@ -182,7 +182,7 @@ const LearnPatternPage: React.FC = () => {
                               className={buttonClasses("primary", "sm", "rounded-full")}
                             >
                               <SquareCode aria-hidden="true" />
-                              Solve in UNBLUFF (judged)
+                              Solve in UNBLUFF (judging coming soon)
                             </Link>
                           )}
                           {progress.signedIn && (
@@ -208,7 +208,7 @@ const LearnPatternPage: React.FC = () => {
                 {!progress.signedIn && (
                   <p className="mt-3 text-sm text-ink-muted">
                     Sign in to mark problems. Marks are self-reported; only judged UNBLUFF
-                    submissions count as verified.
+                    submissions count as verified, and code judging is coming soon.
                   </p>
                 )}
               </GlassCard>

@@ -107,7 +107,7 @@ export function navGroups(sessionId: string | null): NavGroup[] {
           label: "Analytics",
           to: routes.dsaAnalytics,
           icon: BarChart3,
-          hint: "Judged-submission statistics",
+          hint: "Judged-submission statistics (coming soon)",
           match: is("/dsa/analytics"),
         },
         {

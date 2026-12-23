@@ -422,9 +422,11 @@ const CodeWorkspacePage: React.FC = () => {
                   "px-4 py-3 text-sm leading-relaxed text-ink-secondary"
                 )}
               >
-                {exercise.gradable
-                  ? `Submitting is judged on ${exercise.hidden_test_count} hidden tests (suite ${exercise.test_revision}).`
-                  : "Full judging is not available for this question: it has no test suite. You can run your code, but it can't be submitted for a verdict."}
+                {!languages.available
+                  ? "Running and judging code is coming soon, so nothing here can be submitted yet."
+                  : exercise.gradable
+                    ? `Submitting is judged on ${exercise.hidden_test_count} hidden tests (suite ${exercise.test_revision}).`
+                    : "Full judging is not available for this question: it has no test suite. You can run your code, but it can't be submitted for a verdict."}
               </p>
             </section>
           }
@@ -443,9 +445,10 @@ const CodeWorkspacePage: React.FC = () => {
                       role="alert"
                       className="border-b border-line bg-surface-100/60 px-4 py-2.5 text-sm text-ink-primary"
                     >
-                      Code execution isn&apos;t available right now (no execution service
-                      is configured or reachable), so there are no languages to choose.
-                      You can read the problem, but Run and Submit are disabled.
+                      Code execution isn&apos;t available right now; running and judging
+                      code is coming soon. No execution service is configured or
+                      reachable, so there are no languages to choose. You can read the
+                      problem, but Run and Submit are disabled.
                     </p>
                   )}
                   <div className="h-[56vh] min-h-88 lg:h-auto lg:min-h-0 lg:flex-1">

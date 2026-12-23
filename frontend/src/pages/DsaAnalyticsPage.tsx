@@ -124,7 +124,7 @@ const DsaAnalyticsPage: React.FC = () => {
             DSA <em>analytics</em>
           </>
         }
-        description="Based on your judged submissions only. Runs, sample runs and demonstration exercises are never counted."
+        description="Based on your judged submissions only. Runs, sample runs and demonstration exercises are never counted. Code judging is coming soon."
         actions={
           <>
             <Link

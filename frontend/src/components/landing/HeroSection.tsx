@@ -90,9 +90,9 @@ export const HeroSection: React.FC = () => {
               transition={{ duration: 0.8, ease: EASE, delay: 1.35 }}
             >
               <p className="text-lg leading-relaxed text-ink-secondary">
-                UNBLUFF questions every claim on your resume, judges your code against
-                hidden tests, and builds your learning path only from what those records
-                show. Use it to prepare for placements or to plan your way to any role.
+                UNBLUFF questions every claim on your resume and builds your learning path
+                from what your answers show. Use it to prepare for placements or to plan
+                your way to any role.
               </p>
               <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
                 <Magnetic>
