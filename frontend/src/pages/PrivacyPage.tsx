@@ -104,11 +104,11 @@ const PrivacyPage: React.FC = () => (
             have stored with us.
           </>,
           <>
-            Deleting your data in Settings removes it from our database. Your sign-in
-            record (email and password) is held by Firebase Authentication; write to us to
-            have that removed as well. Deleted data may remain in routine backups for a
-            short period. You can also ask us to correct your data or withdraw consent by
-            writing to us.
+            Deleting your account in Settings removes your saved data from our database
+            and your sign-in record (email and password) from Firebase Authentication. If
+            Settings says the sign-in record could not be removed, write to us. Deleted
+            data may remain in routine backups for a short period. You can also ask us to
+            correct your data or withdraw consent by writing to us.
           </>,
         ]}
       />
